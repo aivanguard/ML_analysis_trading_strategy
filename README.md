@@ -10,3 +10,5 @@ There will be a future strike price with various predictions and a spread factor
 However, using the AutoTs framework limits you to a single dependent variable or feature such as timestamp for the ML generated prediction target such as closing price 
 
 But the first default regression model should be an Extreme Gradient Boost (XGB) regressor and then you can build on the results. You're able to use any number of features with this  classical model and you can test out the feature set to review the model metrics in the final results. Also, there would be a classifier model (e.g. XGb classifier) to test out the future directional prediction of the stock or classify the time series according to some multi-class pattern in the prior period time series. 
+
+The first example in the XGB regression doesn't contain any additional rolling volatility feature but that could be added to boost the model metrics after the first run with simple default parameters. See the Jupyter notebook for running the  first model with lagged price and momentum features. The momentum features are easily obtained with Twelve Data API for stock prices for instance.
