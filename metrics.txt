@@ -1,0 +1,6 @@
+
+Evaluation Metrics:
+  MAE:  1.3784
+  RMSE: 1.9054
+  R2:   0.0493
+
